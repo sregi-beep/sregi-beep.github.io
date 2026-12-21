@@ -6,7 +6,7 @@
   <title>Steve Regi</title>
   <meta name="description" content="Steve Regi — quantitative finance, applied mathematics, machine learning, and research portfolio." />
   <meta property="og:title" content="Steve Regi" />
-  <meta property="og:description" content="Personal website for Steve Regi featuring background, experience, leadership, and selected projects." />
+  <meta property="og:description" content="Personal website for Steve Regi featuring background, research, leadership, and selected projects." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,7 +76,7 @@
     }
     .profile-card { padding: var(--space-6); position: sticky; top: 88px; }
     .avatar-wrap { position: relative; margin-bottom: var(--space-6); }
-    .avatar { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 999px; border: 2px solid rgba(255,255,255,.07); background: #0b0f14; }
+    .avatar { width: 100%; aspect-ratio: 1/1; object-fit: cover; object-position: center 20%; border-radius: 999px; border: 2px solid rgba(255,255,255,.07); background: #0b0f14; }
     .status-dot { position: absolute; right: 22px; bottom: 12px; width: 52px; height: 52px; border-radius: 999px; border: 6px solid var(--color-surface); background: #111827; display: grid; place-items: center; color: var(--color-primary); font-size: 1.15rem; }
     .profile-name { font-size: clamp(2rem,1.6rem + 1vw,2.75rem); line-height: 1.02; font-family: var(--font-display); }
     .profile-handle { margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
@@ -112,6 +112,10 @@
     .timeline-org { margin-top: var(--space-1); color: var(--color-primary); font-size: var(--text-sm); }
     .timeline-desc { margin-top: var(--space-3); font-size: var(--text-sm); color: var(--color-text-muted); max-width: 58ch; }
     .timeline-date { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .14em; color: var(--color-text-faint); white-space: nowrap; }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--space-4); }
+    .skill-group { padding: var(--space-5); border: 1px solid var(--color-divider); border-radius: var(--radius-lg); background: rgba(255,255,255,.02); }
+    .skill-label { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .14em; color: var(--color-primary); margin-bottom: var(--space-2); }
+    .skill-list { font-size: var(--text-sm); color: var(--color-text-muted); }
     .projects-preview { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--space-5); }
     .project-card { padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); }
     .project-tag { font-size: var(--text-xs); letter-spacing: .14em; text-transform: uppercase; color: var(--color-primary); }
@@ -133,7 +137,7 @@
     @media (max-width: 1080px) {
       .hero-grid { grid-template-columns: 1fr; }
       .profile-card { position: relative; top: 0; }
-      .section-grid, .projects-preview { grid-template-columns: 1fr; }
+      .section-grid, .projects-preview, .skills-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 720px) {
       .nav { flex-wrap: wrap; padding-block: var(--space-3); }
@@ -178,8 +182,8 @@
       <aside class="profile-card fade-in" aria-label="Profile overview">
         <div class="avatar-wrap">
           <img class="avatar"
-            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80"
-            alt="Profile photo placeholder for Steve Regi"
+            src="images/steve.jpg"
+            alt="Photo of Steve Regi"
             width="900" height="900" loading="eager" />
           <div class="status-dot" aria-hidden="true">&#8961;</div>
         </div>
@@ -204,15 +208,15 @@
 
       <div class="content-col">
         <section class="panel fade-in">
-          <p class="hero-copy">Undergraduate at UIC pursuing a double major in biochemistry and mathematics / CS with a finance minor. I focus on stochastic modeling, financial mathematics, numerical analysis, and machine learning — turning rigorous theory into practical tools.</p>
+          <p class="hero-copy">Senior at UIC graduating May 2027 with a B.S. in Mathematics and a B.S. in Computer Science, plus a minor in Finance. I focus on stochastic modeling, state estimation, algorithmic trading research, and machine learning &mdash; turning rigorous theory into practical tools.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="./projects.html">View projects</a>
             <a class="btn btn-secondary" href="#connect">Connect</a>
           </div>
           <div class="stat-strip" aria-label="Quick stats">
             <div class="stat">
-              <div class="stat-value">UIC</div>
-              <div class="stat-label">Home institution</div>
+              <div class="stat-value">UIC &rsquo;27</div>
+              <div class="stat-label">Math &amp; CS, Finance minor</div>
             </div>
             <div class="stat">
               <div class="stat-value">Math &times; Finance</div>
@@ -229,12 +233,12 @@
           <article class="section-card">
             <div class="eyebrow">About me</div>
             <h2 class="section-title">Analytical, research-driven, and deeply curious.</h2>
-            <p class="section-copy">I enjoy solving complex problems through programming and mathematical modeling, especially at the intersection of technology and finance. I am eager to learn in professional environments and open to internship opportunities in data science, fintech, or quantitative analysis that allow me to grow professionally and gain hands-on experience.</p>
+            <p class="section-copy">I enjoy solving complex problems through programming and mathematical modeling, especially at the intersection of technology and finance. My work spans Monte Carlo simulation of the Ensemble Kalman Filter, Markov-chain models, machine learning for chess evaluation, and backtested trading strategies. I am looking for full-time roles in quantitative trading, quantitative research, or data analytics starting after graduation in 2027.</p>
           </article>
           <article class="section-card">
             <div class="eyebrow">Education</div>
             <h2 class="section-title">University of Illinois Chicago</h2>
-            <p class="section-copy">Double major in biochemistry and mathematics / CS with a finance minor. Honors College and Dean's List. Coursework includes Applied ODE, PDE, Mathematical Modeling, Optimization, and Numerical Analysis — alongside active involvement in research and teaching.</p>
+            <p class="section-copy">B.S. in Mathematics and B.S. in Computer Science with a minor in Finance, expected May 2027. Honors College and Dean's List. Coursework includes Applied ODE, PDE, Mathematical Modeling, Optimization, and Numerical Analysis &mdash; alongside active involvement in research and teaching.</p>
           </article>
         </section>
 
@@ -242,27 +246,63 @@
           <article class="timeline-card fade-in">
             <div class="timeline-heading">
               <div>
-                <div class="eyebrow">Work experience</div>
-                <h2>Research, teaching &amp; technical execution</h2>
+                <div class="eyebrow">Research</div>
+                <h2>Faculty-supervised &amp; independent research</h2>
               </div>
-              <p>Selected roles</p>
+              <p>Selected work</p>
             </div>
             <div class="timeline">
               <div class="timeline-item">
                 <div>
-                  <div class="timeline-role">Teaching Assistant</div>
-                  <div class="timeline-org">Mathematics — University of Illinois Chicago</div>
-                  <p class="timeline-desc">Help with instruction, grading, and peer learning across Calculus courses.</p>
+                  <div class="timeline-role">Ensemble Kalman Filter Research</div>
+                  <div class="timeline-org">Department of Mathematics, UIC &mdash; Advisor: Prof. Gerard Awanou</div>
+                  <p class="timeline-desc">Evaluated the statistical reliability of the Ensemble Kalman Filter in chaotic nonlinear systems using the Lorenz '63 model. Analyzed bias&ndash;variance tradeoffs across ensemble sizes and regimes, and built Python Monte Carlo simulations to study convergence, uncertainty, and failure modes.</p>
                 </div>
-                <div class="timeline-date">Current</div>
+                <div class="timeline-date">Fall 2026</div>
               </div>
               <div class="timeline-item">
                 <div>
-                  <div class="timeline-role">Undergraduate Researcher</div>
-                  <div class="timeline-org">Faculty-led research — UIC</div>
-                  <p class="timeline-desc">Contributed to projects in prime number theory and machine learning applications in chess.</p>
+                  <div class="timeline-role">Machine Learning in Chess</div>
+                  <div class="timeline-org">Math Undergraduate Research Lab (MURL), UIC &mdash; Advisor: Dr. Evangelos Kobotis</div>
+                  <p class="timeline-desc">Investigated ML approaches to chess position evaluation. Designed feature extraction for board-state representation (material count, pawn structure, king safety, mobility) and reviewed AlphaZero, Stockfish NNUE, and Leela Chess Zero.</p>
                 </div>
-                <div class="timeline-date">Recent</div>
+                <div class="timeline-date">Fall 2025</div>
+              </div>
+              <div class="timeline-item">
+                <div>
+                  <div class="timeline-role">Monopoly: Markov-Chain Modeling &amp; Wealth Dynamics</div>
+                  <div class="timeline-org">Independent research</div>
+                  <p class="timeline-desc">Built a Markov-chain model of Monopoly to study long-run landing probabilities and property valuation, compared investment strategies by expected value and ROI, and analyzed wealth concentration with simulations and Gini-coefficient analysis. Wrote the findings up as a research manuscript.</p>
+                </div>
+                <div class="timeline-date">Independent</div>
+              </div>
+              <div class="timeline-item">
+                <div>
+                  <div class="timeline-role">The Quest for Prime Numbers</div>
+                  <div class="timeline-org">UIC Math Undergraduate Research Lab &mdash; Advisor: Dr. Evangelos Kobotis</div>
+                  <p class="timeline-desc">Implemented the Sieve of Eratosthenes, Fermat, Miller&ndash;Rabin, and AKS tests to generate and verify prime candidates. Identified and verified a 300-digit prime with AKS, worked with a five-member team, and presented a research poster.</p>
+                </div>
+                <div class="timeline-date">Spring 2024</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-card fade-in">
+            <div class="timeline-heading">
+              <div>
+                <div class="eyebrow">Work experience</div>
+                <h2>Teaching &amp; peer learning</h2>
+              </div>
+              <p>UIC</p>
+            </div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div>
+                  <div class="timeline-role">Teaching Assistant (Undergraduate Grader &amp; Peer Learning Assistant)</div>
+                  <div class="timeline-org">University of Illinois Chicago</div>
+                  <p class="timeline-desc">Provide peer learning support by explaining mathematical concepts and guiding students through difficult problems. Led review sessions for 100+ students and graded 200+ assignments and exams per semester, delivering targeted feedback that reduced common errors across successive assignments.</p>
+                </div>
+                <div class="timeline-date">Jan 2024 &ndash; Present</div>
               </div>
             </div>
           </article>
@@ -278,23 +318,46 @@
             <div class="timeline">
               <div class="timeline-item">
                 <div>
-                  <div class="timeline-role">Peer Leadership &amp; Academic Mentorship</div>
-                  <div class="timeline-org">Teaching and support roles at UIC</div>
-                  <p class="timeline-desc">Collaborated with professor in teaching course materials, identifying student needs and adjusting teaching methods accordingly. Also helped break down complex concepts to students through verbal lectures and written feedback.</p>
+                  <div class="timeline-role">Presenter &amp; Project Contributor &mdash; Mathematics Group</div>
+                  <div class="timeline-org">ACM at UIC</div>
+                  <p class="timeline-desc">Delivered student-led lectures on game theory and stochastic calculus and facilitated discussion among peers. Studied game-theoretic models through Theory of Games and Economic Behavior and contributed to group presentations.</p>
                 </div>
-                <div class="timeline-date">Ongoing</div>
+                <div class="timeline-date">Spring 2024 &ndash; Spring 2026</div>
+              </div>
+              <div class="timeline-item">
+                <div>
+                  <div class="timeline-role">Presenter &amp; Project Contributor &mdash; Algorithmic Trading Group</div>
+                  <div class="timeline-org">ACM at UIC</div>
+                  <p class="timeline-desc">Developed and backtested trading strategies in Python, pandas, NumPy, Excel, and QuantConnect, with simulated trading on thinkorswim. Researched pairs trading, arbitrage, CANSLIM, and the Turtle Trading System, compared returns against the S&amp;P 500 and other benchmarks, and presented methods, results, and limitations &mdash; including strategies that failed &mdash; to club members.</p>
+                </div>
+                <div class="timeline-date">Spring 2024 &ndash; Spring 2026</div>
               </div>
               <div class="timeline-item">
                 <div>
                   <div class="timeline-role">Director of Logistics</div>
                   <div class="timeline-org">TEDx UofIChicago</div>
-                  <p class="timeline-desc">Handle speaker correspondence including, but not limited to, scheduling, sharing event details, and maintaining clear communication to ensure a seamless experience. Also work with campus resources (such as CSI) to reserve spaces and ensure the venue is properly prepared.</p>
+                  <p class="timeline-desc">Run end-to-end event logistics for a 200+ attendee event: venue operations, vendor management, and day-of execution. Maintain timelines, run-of-show documents, and checklists for a 10+ member organizing committee, negotiate with vendors and campus facilities on AV, catering, and setup within budget, and oversee volunteer recruitment, scheduling, and briefing.</p>
                 </div>
-                <div class="timeline-date">Ongoing</div>
+                <div class="timeline-date">Aug 2025 &ndash; Present</div>
               </div>
             </div>
           </article>
         </div>
+
+        <section class="timeline-card fade-in" aria-labelledby="skills-heading">
+          <div class="timeline-heading">
+            <div>
+              <div class="eyebrow">Technical skills</div>
+              <h2 id="skills-heading">Tools I work with</h2>
+            </div>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-group"><div class="skill-label">Languages</div><p class="skill-list">Python, JavaScript, SQL, Julia, R</p></div>
+            <div class="skill-group"><div class="skill-label">Frameworks &amp; libraries</div><p class="skill-list">scikit-learn, pandas, matplotlib, NumPy, Flask</p></div>
+            <div class="skill-group"><div class="skill-label">Developer tools</div><p class="skill-list">Git, GitHub, VS Code, Jupyter Notebook, Cursor, Copilot, Power BI</p></div>
+            <div class="skill-group"><div class="skill-label">Finance</div><p class="skill-list">Financial modeling, DCF valuation, peer benchmarking, Tableau, Bloomberg (familiar), Excel</p></div>
+          </div>
+        </section>
 
         <section class="timeline-card fade-in" aria-labelledby="featured-heading">
           <div class="timeline-heading">
@@ -308,7 +371,7 @@
             <article class="project-card">
               <div class="project-tag">Python &middot; ML &middot; Flask</div>
               <h3>Chess Engine</h3>
-              <p>Alpha-beta search engine with a custom neural network evaluator and Flask web UI. Deployed live on Render.</p>
+              <p>Alpha-beta search engine with transposition tables, null-move pruning, and quiescence search, plus a PyTorch neural-network evaluator and a Flask web UI deployed on Render.</p>
               <a class="project-link" href="https://github.com/sregi-beep/chess-project" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
             </article>
             <article class="project-card">
@@ -317,19 +380,29 @@
               <p>Daily quant practice dashboard with 100+ problems across 8 topics, live markets data, and a seeded daily shuffle.</p>
               <a class="project-link" href="https://github.com/sregi-beep/personal-app" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
             </article>
+            <article class="project-card">
+              <div class="project-tag">Python &middot; scikit-learn &middot; pandas</div>
+              <h3>Chess ML Models</h3>
+              <p>Random Forest and Gradient Boosting models predicting outcomes for 1,500+ chess positions, with a full pipeline from PGN parsing to feature engineering, training, and evaluation.</p>
+            </article>
+            <article class="project-card">
+              <div class="project-tag">Python &middot; Tableau &middot; Valuation</div>
+              <h3>Cloudflare (NET) Investment Dashboard</h3>
+              <p>Interactive dashboard making a high-conviction buy case for Cloudflare: DCF valuation, peer benchmarking against Zscaler and CrowdStrike, and bear/base/bull revenue scenarios with 5-year projections.</p>
+            </article>
           </div>
         </section>
 
         <section id="connect" class="connect-card fade-in">
           <div class="eyebrow">Connect</div>
           <h2 class="section-title">Links, r&eacute;sum&eacute; &amp; public profiles</h2>
-          <p class="section-copy">Feel free to reach out via LinkedIn or explore my work on GitHub. I'm open to conversations about internship opportunities in data science, fintech, and quantitative analysis.</p>
+          <p class="section-copy">Feel free to reach out via LinkedIn or explore my work on GitHub. I'm open to conversations about full-time opportunities in quantitative trading, quantitative research, and data analytics.</p>
           <div class="connect-links">
             <a href="https://github.com/sregi-beep" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/steve-regi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="mailto:sregi@uic.edu" aria-label="Request resume via email">Request R&eacute;sum&eacute;</a>
+            <a href="mailto:sregi2@uic.edu" aria-label="Request resume via email">Request R&eacute;sum&eacute;</a>
           </div>
-          <p class="resume-note">Interested in my r&eacute;sum&eacute; or CV? I'd be happy to share it — please reach out via LinkedIn or email and I will send it over promptly.</p>
+          <p class="resume-note">Interested in my r&eacute;sum&eacute; or CV? I'd be happy to share it &mdash; please reach out via LinkedIn or email and I will send it over promptly.</p>
           <footer>&copy; 2026 Steve Regi</footer>
         </section>
       </div>
